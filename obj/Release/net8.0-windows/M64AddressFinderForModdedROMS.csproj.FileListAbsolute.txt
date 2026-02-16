@@ -1,0 +1,16 @@
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\bin\Release\net8.0-windows\M64AddressFinderForModdedROMS.exe
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\bin\Release\net8.0-windows\M64AddressFinderForModdedROMS.deps.json
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\bin\Release\net8.0-windows\M64AddressFinderForModdedROMS.runtimeconfig.json
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\bin\Release\net8.0-windows\M64AddressFinderForModdedROMS.dll
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\bin\Release\net8.0-windows\M64AddressFinderForModdedROMS.pdb
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\M64AddressFinderForModdedROMS.Form1.resources
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\M64AddressFinderForModdedROMS.csproj.GenerateResource.cache
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\M64AddressFinderForModdedROMS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\M64AddressFinderForModdedROMS.AssemblyInfoInputs.cache
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\M64AddressFinderForModdedROMS.AssemblyInfo.cs
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\M64AddressFinderForModdedROMS.csproj.CoreCompileInputs.cache
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\M64AddressFinderForModdedROMS.dll
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\refint\M64AddressFinderForModdedROMS.dll
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\M64AddressFinderForModdedROMS.pdb
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\M64AddressFinderForModdedROMS.genruntimeconfig.cache
+C:\Users\Intel\source\repos\M64AddressFinderForModdedROMS\M64AddressFinderForModdedROMS\obj\Release\net8.0-windows\ref\M64AddressFinderForModdedROMS.dll
